@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback - Hotel or Resort</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="staff-page">
+
+    <nav class="topnav">
+        <div class="logo">Hotel or Resort</div>
+        <div>
+            <a href="index.html">Guest Site</a>
+            <a href="staff.html">Staff Portal</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Customer Feedback Tracker</h1>
+
+        <div class="feedback-form">
+            <h2>Digital Feedback Collection Form</h2>
+            <input type="text" placeholder="Feedback ID">
+            <input type="text" placeholder="Guest ID/Name">
+            <input type="text" placeholder="Room ID">
+            <select>
+                <option>Rating</option>
+                <option>5 - Excellent</option>
+                <option>4 - Good</option>
+                <option>3 - Average</option>
+                <option>2 - Poor</option>
+                <option>1 - Terrible</option>
+            </select>
+            <select>
+                <option>Department Concerned</option>
+                <option>Front Desk</option>
+                <option>Housekeeping</option>
+                <option>Maintenance</option>
+                <option>Others</option>
+            </select>
+            <textarea placeholder="Comments"></textarea>
+            <button>Submit Feedback</button>
+        </div>
+
+        <h2>Feedback Monitoring Dashboard</h2>
+        <table>
+            <tr><th>Feedback ID</th><th>Guest ID/Name</th><th>Room ID</th><th>Rating</th><th>Department</th><th>Status</th><th>Actions</th></tr>
+            <tr><td>FB001</td><td>GST001 / Juan Dela Cruz</td><td>RM101</td><td>5</td><td>All</td><td>Resolved</td><td><button>View Details</button></td></tr>
+            <tr><td>FB002</td><td>GST002 / Maria Santos</td><td>RM205</td><td>3</td><td>Housekeeping</td><td>Pending</td><td><button>Take Action</button></td></tr>
+        </table>
+    </div>
+
+</body>
+</html>

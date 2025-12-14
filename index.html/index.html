@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel or Resort- Reserve Your Stay</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="guest-page">
+
+    <!-- Video Background -->
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-luxury-hotel-exterior-at-night-2410-large.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">Hotel or Resort</div>
+        <div>
+            <a href="staff.html" class="btn-outline">Staff Login</a>
+            <a href="feedback.html" class="btn-outline">Leave Feedback</a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+        <h1>Reserve Your Ideal Holiday</h1>
+        <p>Experience luxury, comfort, and unforgettable moments</p>
+
+        <div class="booking-card">
+            <h2>Online Booking Module</h2>
+            <div class="form-grid">
+                <input type="text" placeholder="Guest Name">
+                <input type="text" placeholder="Check-in Date" onfocus="(this.type='date')">
+                <input type="text" placeholder="Check-out Date" onfocus="(this.type='date')">
+                <select>
+                    <option>Select Room Type</option>
+                    <option>Standard</option>
+                    <option>Deluxe</option>
+                    <option>Suite</option>
+                </select>
+                <select>
+                    <option>Payment Method</option>
+                    <option>Credit Card</option>
+                    <option>Cash on Arrival</option>
+                </select>
+                <textarea placeholder="Special Requests"></textarea>
+            </div>
+            <button class="book-now">Check Availability & Book</button>
+        </div>
+
+        <div class="stats">
+            <div><h3>150+</h3><p>Luxury Rooms</p></div>
+            <div><h3>45K+</h3><p>Happy Guests</p></div>
+            <div><h3>4.9</h3><p>Average Rating</p></div>
+        </div>
+    </div>
+</body>
+</html>

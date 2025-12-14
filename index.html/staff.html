@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Portal - Hotel or Resort</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="staff-page">
+
+    <nav class="topnav">
+        <div class="logo">Hotel or Resort Staff</div>
+        <div>
+            <a href="index.html">Guest Site</a>
+            <a href="feedback.html">Feedback Tracker</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Staff Management Portal</h1>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab('reservation')">Reservation System</button>
+            <button class="tab-btn" onclick="openTab('housekeeping')">Housekeeping Management</button>
+        </div>
+
+        <!-- Reservation System -->
+        <div id="reservation" class="tab-content active">
+            <h2>Centralized Booking Management Dashboard</h2>
+            <table>
+                <tr><th>Reservation ID</th><th>Guest ID/Name</th><th>Room ID/Type</th><th>Check-in</th><th>Check-out</th><th>Status</th><th>Payment Status</th><th>Actions</th></tr>
+                <tr><td>RES001</td><td>GST001 / Juan Dela Cruz</td><td>RM101 / Deluxe</td><td>2025-12-15</td><td>2025-12-18</td><td>Confirmed</td><td>Paid</td><td><button>Edit</button> <button>Cancel</button></td></tr>
+                <tr><td>RES002</td><td>GST002 / Maria Santos</td><td>RM205 / Standard</td><td>2025-12-20</td><td>2025-12-22</td><td>Pending</td><td>Pending</td><td><button>Confirm Payment</button></td></tr>
+            </table>
+        </div>
+
+        <!-- Housekeeping Management -->
+        <div id="housekeeping" class="tab-content">
+            <h2>Housekeeping Dashboard</h2>
+            <table>
+                <tr><th>Task ID</th><th>Room ID</th><th>Task Type</th><th>Status</th><th>Assigned Staff ID/Name</th><th>Date Assigned</th><th>Actions</th></tr>
+                <tr><td>TSK001</td><td>RM101</td><td>Cleaning</td><td>Vacant Dirty</td><td>STF001 / Anna Santos</td><td>2025-12-14</td><td><button>Update Status</button></td></tr>
+                <tr><td>TSK002</td><td>RM205</td><td>Inspection</td><td>In Progress</td><td>STF002 / Liza Cruz</td><td>2025-12-15</td><td><button>Mark Complete</button></td></tr>
+            </table>
+
+            <div class="maintenance-form">
+                <h3>Maintenance Request Reporting</h3>
+                <input type="text" placeholder="Maintenance ID">
+                <input type="text" placeholder="Room ID">
+                <textarea placeholder="Issue Description"></textarea>
+                <input type="text" placeholder="Assigned Staff ID">
+                <button>Submit Request</button>
+            </div>
+        </div>
+    </div>
+
+<script>
+function openTab(tabId) {
+    document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    document.getElementById(tabId).classList.add('active');
+    event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
